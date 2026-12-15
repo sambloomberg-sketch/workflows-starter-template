@@ -33,7 +33,7 @@
 		"react-dom": "^19.1.2"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.15.3",
+		"@cloudflare/vite-plugin": "^1.72.2",
 		"@cloudflare/vitest-plugin": "^1.0.0",
 		"@eslint/js": "^9.33.0",
 		"@types/react": "^19.1.10",
@@ -50,6 +50,6 @@
 		"typescript-eslint": "^8.39.1",
 		"vite": "^7.1.2",
 		"vitest": "^4.1.12",
-		"wrangler": "^4.173.1"
+		"wrangler": "~4.172.0"
 	}
 }
